@@ -1,0 +1,1 @@
+## Nginx Anti-Fingerprint
