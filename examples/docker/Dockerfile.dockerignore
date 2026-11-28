@@ -1,0 +1,11 @@
+**
+!pyproject.toml
+!src/
+!src/**
+src/**/__pycache__/
+src/**/*.pyc
+src/*.egg-info/
+!examples/
+!examples/docker/
+!examples/docker/demo.py
+!examples/docker/nginx.conf

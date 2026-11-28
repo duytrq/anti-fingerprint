@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nginx-anti-fingerprint"
+version = "0.1.0"
+description = "Install Wapparalyser-compatible fingerprints in an existing Nginx site"
+requires-python = ">=3.10"
+
+[project.scripts]
+anti-fingerprint = "anti_fingerprint.cli:entrypoint"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"anti_fingerprint" = ["filter.js"]
+"anti_fingerprint.reference" = ["*.json", "LICENSE"]
